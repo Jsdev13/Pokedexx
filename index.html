@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <main>
+
+        <section class="pokemon-list"></section>
+        <template class="template-pokemon">
+            <div class="pokemon">
+
+                <p class="pokeid"></p>
+                <p class="name"></p>
+                <img class="image" alt="Image Pokémon">
+            </div>
+        </template>
+
+        <section class="pokemon-detail">
+            <div class="search-container">
+                <form action="#">
+                    <input type="text" id="poke-name" name="poke-name" class="search-bar" placeholder="Nom du Pokémon">
+                    <button type="submit">Rechercher</button>
+                </form>
+                <div id="result"></div>
+            </div>
+            
+            <div class="evolution-container">
+                <p class="evo-id"></p>
+                
+                </div>
+            
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+main {
+
+    background-color: red;
+    display: grid;
+    padding: 10px;
+    grid-template-columns: 1fr 1fr ;
+    min-height: 100vh;
+}
+
+body {
+    margin: 0px;
+}
+
+.pokemon-list {
+    background-color: rgb(245, 56, 43);
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 2rem;
+    gap: 2rem;
+    overflow-y: auto;
+}
+
+.pokemon-detail {
+  display: grid;
+  height: 100vh;
+  justify-content: center;      
+  padding: 2rem;
+ 
+}
+
+
+/* Style de la barre de recherche */
+.search {
+  padding: 0.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  
+}
+
+/* Style de chaque carte Pokémon */
+.pokemon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #2e2c2c;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  color: white;
+}
+
+/* Image Pokémon */
+.pokemon .image {
+  width: 80px;
+  height: 80px;
+
+}
+
+.search-bar {
+ background: rgba(39, 15, 15, 0.16);
+  color: rgb(255, 255, 255);
+  padding: 13px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  width: 310px;
+  max-width: 80vw;
+  outline: none;
+}
+
+#result {
+    display: grid;
+    justify-content: center ;
+    font-size: 30px;
+    color: white;
+    font-weight: bold;
+
+}
+
+p {
+    display: flex;
+    justify-content: center;
+    
+}
+
+img {
+    width: 250px;
+    display: flex;
+    justify-content: center;
+    
+}
+
+
+.type-badge {
+  display: flex;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 5px 10px;
+  margin: 5px;
+  font-weight: bold;
+}
+
+.type-icon {
+  display: flex;
+  justify-content: center;
+  width: 80px;
+  height: 80px;
+  margin-right: 6px;
+}
+
+.types {
+  display: flex;
+
+  justify-content: center;
+}
+
+.types-container h3 {
+  
+  font-size: 20px;
+}
+
+h3 {
+    display: flex;
+    justify-content: center;
+}
+
+.evolution-container {
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+
+}
+
+span {
+    margin-top: 20px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+ }
+
+ .evolution-bar {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.evolution-item {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-align: center;
+  min-width: 80px;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  display: flex;
+  padding: 30px;
+  width: 350px;
+  height: 55px;
+  align-items: center;
+  gap: 30px;
+}
+
+
+.evolution-id {
+  font-weight: bold;
+  margin: 0;
+}
+
+.evolution-img {
+  width: 50px;
+  margin: 5px auto;
+  display: block;
+  margin-left: 180px;
+}
+
+.evolution-name {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.types-container {
+    display: flex;
+    justify-content: end;
+}
